@@ -4,7 +4,7 @@ import type { Project } from "@/data/projects";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <div className="flex flex-col justify-between rounded-lg border border-border bg-card p-6 transition-colors hover:border-accent">
+    <div className="flex flex-col justify-between rounded-xl border border-border/70 bg-card/65 p-6 backdrop-blur-md transition-all duration-300 hover:border-accent/70 hover:bg-card/85 hover:shadow-lg hover:shadow-accent/5">
       <div>
         <h3 className="text-lg font-semibold text-foreground">
           {project.title}

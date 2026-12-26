@@ -28,7 +28,7 @@ export function About() {
           <a
             href={profile.resumeSrc}
             download
-            className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm text-foreground transition-colors hover:border-accent hover:text-accent"
+            className="inline-flex items-center gap-2 rounded-full border border-border/80 bg-background/50 px-4 py-2 text-sm text-foreground backdrop-blur-sm transition-colors hover:border-accent hover:text-accent"
           >
             <Download size={16} />
             Resume
@@ -50,7 +50,7 @@ export function About() {
               {profile.skills.map((skill) => (
                 <span
                   key={skill}
-                  className="rounded-full border border-border px-3 py-1 text-sm text-foreground"
+                  className="rounded-full border border-border/80 bg-background/45 px-3 py-1 text-sm text-foreground backdrop-blur-sm"
                 >
                   {skill}
                 </span>
